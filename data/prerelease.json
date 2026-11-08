@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-31",
+ "updated": "2026-11-08",
  "cards": [
   {
    "cid": -231225658,
@@ -42,6 +42,16 @@
    "number": "RV02-JP004"
   },
   {
+   "cid": -916725678,
+   "name": "方界領域",
+   "ruby": "ほうかいりょういき",
+   "kind": "spell",
+   "level": 0,
+   "sub": "field",
+   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
+   "number": "RV02-JP005"
+  },
+  {
    "cid": -159937406,
    "name": "方界覚",
    "ruby": "ほうかいボーディ",
@@ -50,6 +60,16 @@
    "sub": "continuous",
    "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
    "number": "RV02-JP006"
+  },
+  {
+   "cid": -349407574,
+   "name": "方界防陣",
+   "ruby": "ほうかいぼうじん",
+   "kind": "trap",
+   "level": 0,
+   "sub": "counter",
+   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
+   "number": "RV02-JP007"
   },
   {
    "cid": -438475408,
