@@ -1,6 +1,106 @@
 {
- "updated": "2026-11-08",
+ "updated": "2026-11-15",
  "cards": [
+  {
+   "cid": -206936730,
+   "name": "導かれし幻獣－青眼の亜白龍",
+   "ruby": "みちびかれしげんじゅう－ブルーアイズ・オルタナティブ・ホワイト・ドラゴン",
+   "kind": "effect",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP001"
+  },
+  {
+   "cid": -744259083,
+   "name": "クリスタル・クラウド・ドラゴン",
+   "ruby": "クリスタル・クラウド・ドラゴン",
+   "kind": "effect",
+   "level": 6,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP002"
+  },
+  {
+   "cid": -422590900,
+   "name": "アサルト・スラッシュ・ワイバーン",
+   "ruby": "アサルト・スラッシュ・ワイバーン",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP003"
+  },
+  {
+   "cid": -264427866,
+   "name": "身代わりの闇・道化師 サギー",
+   "ruby": "みがわりのやみ・どうけし サギー",
+   "kind": "effect",
+   "level": 3,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP004"
+  },
+  {
+   "cid": -540718379,
+   "name": "ブルーアイズ・カオス・ＭＡＸＩＭＵＭ・ドラゴン",
+   "ruby": "ブルーアイズ・カオス・マキシマム・ドラゴン",
+   "kind": "ritual",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP027"
+  },
+  {
+   "cid": -13654516,
+   "name": "真青眼の超究極竜",
+   "ruby": "ネオ・ブルーアイズ・ハイパー・アルティメットドラゴン",
+   "kind": "fusion",
+   "level": 12,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP029"
+  },
+  {
+   "cid": -99842597,
+   "name": "果て無き闇",
+   "ruby": "はてなきやみ",
+   "kind": "spell",
+   "level": 0,
+   "sub": "field",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP049"
+  },
+  {
+   "cid": -670343853,
+   "name": "ネオ・カオス・フォーム",
+   "ruby": "ネオ・カオス・フォーム",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP050"
+  },
+  {
+   "cid": -337614968,
+   "name": "次元超越",
+   "ruby": "じげんちょうえつ",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP051"
+  },
+  {
+   "cid": -446490490,
+   "name": "パンデミック・インフェクション",
+   "ruby": "パンデミック・インフェクション",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP071"
+  },
   {
    "cid": -231225658,
    "name": "無窮方界器プリティマ",
@@ -102,6 +202,16 @@
    "number": "RV02-JP028"
   },
   {
+   "cid": -883881127,
+   "name": "海晶乙女ブルークリスタルハート",
+   "ruby": "マリンセスブルークリスタルハート",
+   "kind": "link",
+   "level": 2,
+   "sub": "",
+   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
+   "number": "RV02-JP029"
+  },
+  {
    "cid": -789842615,
    "name": "海晶乙女トゥルースハート",
    "ruby": "マリンセストゥルースハート",
@@ -120,6 +230,16 @@
    "sub": "continuous",
    "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
    "number": "RV02-JP031"
+  },
+  {
+   "cid": -97299208,
+   "name": "海晶乙女神流",
+   "ruby": "マリンセス・オーバ－フロー",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
+   "number": "RV02-JP032"
   },
   {
    "cid": -580223833,
@@ -172,6 +292,16 @@
    "number": "RV02-JP054"
   },
   {
+   "cid": -119861936,
+   "name": "王の記憶－オベリスクの巨神兵",
+   "ruby": "ファラオのきおく－オベリスクのきょしんへい",
+   "kind": "effect",
+   "level": 10,
+   "sub": "",
+   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "number": "MVB1-JP001"
+  },
+  {
    "cid": -924296231,
    "name": "黒金の暴竜ガンドラＸ",
    "ruby": "くろがねのぼうりゅうガンドラクロス",
@@ -190,6 +320,26 @@
    "sub": "continuous",
    "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
    "number": "MVB1-JP005"
+  },
+  {
+   "cid": -598358624,
+   "name": "強化反撃",
+   "ruby": "エンハンスド・カウンター",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "number": "MVB1-JP006"
+  },
+  {
+   "cid": -190760958,
+   "name": "ドラゴンズ・オーブ",
+   "ruby": "ドラゴンズ・オーブ",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "number": "MVB1-JP007"
   },
   {
    "cid": -1520381,
