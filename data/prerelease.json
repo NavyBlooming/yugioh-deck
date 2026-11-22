@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-22",
  "cards": [
   {
    "cid": -206936730,
@@ -102,196 +102,6 @@
    "number": "PASO-JP071"
   },
   {
-   "cid": -231225658,
-   "name": "無窮方界器プリティマ",
-   "ruby": "むきゅうほうかいきプリティマ",
-   "kind": "effect",
-   "level": 4,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP001"
-  },
-  {
-   "cid": -630043219,
-   "name": "燎炎方界神アルディティア・ヘル・ブレイズ",
-   "ruby": "りょうえんほうかいしんアルディティア・ヘル・ブレイズ",
-   "kind": "fusion",
-   "level": 6,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP002"
-  },
-  {
-   "cid": -614568987,
-   "name": "溟淵方界神アビス・ヴァグラーダ",
-   "ruby": "めいえんほうかいしんアビス・ヴァグラーダ",
-   "kind": "fusion",
-   "level": 8,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP003"
-  },
-  {
-   "cid": -519619153,
-   "name": "創世方界超神ディヴァイン・アニマ・インフィニティ",
-   "ruby": "そうせいほうかいちょうしんディヴァイン・アニマ・インフィニティ",
-   "kind": "fusion",
-   "level": 10,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP004"
-  },
-  {
-   "cid": -916725678,
-   "name": "方界領域",
-   "ruby": "ほうかいりょういき",
-   "kind": "spell",
-   "level": 0,
-   "sub": "field",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP005"
-  },
-  {
-   "cid": -159937406,
-   "name": "方界覚",
-   "ruby": "ほうかいボーディ",
-   "kind": "spell",
-   "level": 0,
-   "sub": "continuous",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP006"
-  },
-  {
-   "cid": -349407574,
-   "name": "方界防陣",
-   "ruby": "ほうかいぼうじん",
-   "kind": "trap",
-   "level": 0,
-   "sub": "counter",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP007"
-  },
-  {
-   "cid": -438475408,
-   "name": "海晶乙女アズリー",
-   "ruby": "マリンセスアズリー",
-   "kind": "effect",
-   "level": 3,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP026"
-  },
-  {
-   "cid": -757232500,
-   "name": "海晶乙女ウルピス",
-   "ruby": "マリンセスウルピス",
-   "kind": "effect",
-   "level": 5,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP027"
-  },
-  {
-   "cid": -985501685,
-   "name": "アクア・リヴァイアサン＠マリンセス",
-   "ruby": "アクア・リヴァイアサンアットマリンセス",
-   "kind": "ritual",
-   "level": 7,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP028"
-  },
-  {
-   "cid": -883881127,
-   "name": "海晶乙女ブルークリスタルハート",
-   "ruby": "マリンセスブルークリスタルハート",
-   "kind": "link",
-   "level": 2,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP029"
-  },
-  {
-   "cid": -789842615,
-   "name": "海晶乙女トゥルースハート",
-   "ruby": "マリンセストゥルースハート",
-   "kind": "link",
-   "level": 4,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP030"
-  },
-  {
-   "cid": -144779849,
-   "name": "海晶乙女の礁湖",
-   "ruby": "マリンセス・リーフ・ラグーン",
-   "kind": "spell",
-   "level": 0,
-   "sub": "continuous",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP031"
-  },
-  {
-   "cid": -97299208,
-   "name": "海晶乙女神流",
-   "ruby": "マリンセス・オーバ－フロー",
-   "kind": "trap",
-   "level": 0,
-   "sub": "normal",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP032"
-  },
-  {
-   "cid": -580223833,
-   "name": "ゴーストリック・リッチー",
-   "ruby": "ゴーストリック・リッチー",
-   "kind": "effect",
-   "level": 3,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP050"
-  },
-  {
-   "cid": -950271325,
-   "name": "ゴーストリックの妖狐",
-   "ruby": "ゴーストリックのようこ",
-   "kind": "xyz",
-   "level": 2,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP051"
-  },
-  {
-   "cid": -732443131,
-   "name": "ゴーストリック・マスター アルカード",
-   "ruby": "ゴーストリック・マスター アルカード",
-   "kind": "xyz",
-   "level": 6,
-   "sub": "",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP052"
-  },
-  {
-   "cid": -396973057,
-   "name": "ゴーストリック・ガーデン",
-   "ruby": "ゴーストリック・ガーデン",
-   "kind": "spell",
-   "level": 0,
-   "sub": "field",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP053"
-  },
-  {
-   "cid": -121517646,
-   "name": "ゴーストリック・アート",
-   "ruby": "ゴーストリック・アート",
-   "kind": "spell",
-   "level": 0,
-   "sub": "quickplay",
-   "set": "REVOLUTION BOOSTER －方界・マリンセス・ゴーストリック－",
-   "number": "RV02-JP054"
-  },
-  {
    "cid": -119861936,
    "name": "王の記憶－オベリスクの巨神兵",
    "ruby": "ファラオのきおく－オベリスクのきょしんへい",
@@ -310,6 +120,16 @@
    "sub": "",
    "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
    "number": "MVB1-JP002"
+  },
+  {
+   "cid": -175291958,
+   "name": "方界雷霆",
+   "ruby": "ほうかいヴァジュラ",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "number": "MVB1-JP004"
   },
   {
    "cid": -660559542,

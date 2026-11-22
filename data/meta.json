@@ -1,14 +1,14 @@
 {
  "format": 3,
- "source_md5": "\"991a4f2018e04d10b1934652dc8b30a1\"",
- "updated": "2026-11-15",
+ "source_md5": "\"ea787bc929adea7e660727d634e39d05\"",
+ "updated": "2026-11-22",
  "limits_hash": "22d8ccec6ccf3cd6e9a68de1801444f2503186d2f3d628e28b0f517f0ba6e549",
  "limits_count": {
   "forbidden": 94,
   "limited": 95,
   "semi_limited": 13
  },
- "count": 14353,
+ "count": 14375,
  "excluded": [
   {
    "cid": 5297,
