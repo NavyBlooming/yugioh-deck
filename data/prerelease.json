@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "cards": [
   {
    "cid": -206936730,
@@ -40,6 +40,16 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP004"
+  },
+  {
+   "cid": -420251238,
+   "name": "ホワイト・ホーンズ・バスター・ドラゴン",
+   "ruby": "ホワイト・ホーンズ・バスター・ドラゴン",
+   "kind": "effect",
+   "level": 10,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP022"
   },
   {
    "cid": -540718379,
