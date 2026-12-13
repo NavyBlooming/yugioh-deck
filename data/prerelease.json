@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-13",
  "cards": [
   {
    "cid": -206936730,
@@ -42,6 +42,86 @@
    "number": "PASO-JP004"
   },
   {
+   "cid": -429628475,
+   "name": "インフェルニティ・ドワーフ・ＺＥＲＯ",
+   "ruby": "インフェルニティ・ドワーフ・ゼロ",
+   "kind": "effect",
+   "level": 2,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP010"
+  },
+  {
+   "cid": -672922359,
+   "name": "インフェルニティ・ネクロマンサー・ＺＥＲＯ",
+   "ruby": "インフェルニティ・ネクロマンサー・ゼロ",
+   "kind": "effect",
+   "level": 3,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP011"
+  },
+  {
+   "cid": -657978959,
+   "name": "インフェルニティ・デーモン・ＺＥＲＯ",
+   "ruby": "インフェルニティ・デーモン・ゼロ",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP012"
+  },
+  {
+   "cid": -568367746,
+   "name": "インフェルニティ・デストロイヤー・ＺＥＲＯ",
+   "ruby": "インフェルニティ・デストロイヤー・ゼロ",
+   "kind": "effect",
+   "level": 6,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP013"
+  },
+  {
+   "cid": -700340578,
+   "name": "ピィニャ・プニコール",
+   "ruby": "ピィニャ・プニコール",
+   "kind": "effect",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP014"
+  },
+  {
+   "cid": -338176987,
+   "name": "ピィニャ・ペロロ",
+   "ruby": "ピィニャ・ペロロ",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP015"
+  },
+  {
+   "cid": -589030969,
+   "name": "ピィニャ・ラパパン",
+   "ruby": "ピィニャ・ラパパン",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP016"
+  },
+  {
+   "cid": -558762107,
+   "name": "ピィニャ・ポッポム",
+   "ruby": "ピィニャ・ポッポム",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP017"
+  },
+  {
    "cid": -420251238,
    "name": "ホワイト・ホーンズ・バスター・ドラゴン",
    "ruby": "ホワイト・ホーンズ・バスター・ドラゴン",
@@ -50,6 +130,16 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP022"
+  },
+  {
+   "cid": -995326910,
+   "name": "羊魔アニュス・ディア",
+   "ruby": "ようまアニュス・ディア",
+   "kind": "effect",
+   "level": 2,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP024"
   },
   {
    "cid": -540718379,
@@ -70,6 +160,66 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP029"
+  },
+  {
+   "cid": -753973749,
+   "name": "ハッピィニャ！パパパーティー！！",
+   "ruby": "ハッピィニャ！パパパーティー！！",
+   "kind": "fusion",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP031"
+  },
+  {
+   "cid": -242895079,
+   "name": "冥府の瞳 ワンハンドレッド・アイ・ドラゴン",
+   "ruby": "めいふのひとみ ワンハンドレッド・アイ・ドラゴン",
+   "kind": "synchro",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP036"
+  },
+  {
+   "cid": -440113907,
+   "name": "ＤＴインフェルニティ・ナイトメア",
+   "ruby": "ダークチューナーインフェルニティ・ナイトメア",
+   "kind": "synchro",
+   "level": 10,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP037"
+  },
+  {
+   "cid": -379773773,
+   "name": "地縛巨神 Ｃｃａｐａｃ Ａｐｕ",
+   "ruby": "じばくきょしん コカパク アプ",
+   "kind": "synchro",
+   "level": 12,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP038"
+  },
+  {
+   "cid": -872085537,
+   "name": "ハッピィニャ！パパパレード！！",
+   "ruby": "ハッピィニャ！パパパレード！！",
+   "kind": "synchro",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP039"
+  },
+  {
+   "cid": -739448099,
+   "name": "ハッピィニャ！プププニコール！！",
+   "ruby": "ハッピィニャ！プププニコール！！",
+   "kind": "xyz",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP040"
   },
   {
    "cid": -99842597,
@@ -102,6 +252,46 @@
    "number": "PASO-JP051"
   },
   {
+   "cid": -445514502,
+   "name": "サティスファクション・プライド",
+   "ruby": "サティスファクション・プライド",
+   "kind": "spell",
+   "level": 0,
+   "sub": "field",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP054"
+  },
+  {
+   "cid": -819483096,
+   "name": "ゼロ・サティスファクション",
+   "ruby": "ゼロ・サティスファクション",
+   "kind": "spell",
+   "level": 0,
+   "sub": "continuous",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP055"
+  },
+  {
+   "cid": -166552857,
+   "name": "ピィニャ・プラネット",
+   "ruby": "ピィニャ・プラネット",
+   "kind": "spell",
+   "level": 0,
+   "sub": "field",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP056"
+  },
+  {
+   "cid": -670826535,
+   "name": "ピィニャ・サークル",
+   "ruby": "ピィニャ・サークル",
+   "kind": "spell",
+   "level": 0,
+   "sub": "quickplay",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP057"
+  },
+  {
    "cid": -446490490,
    "name": "パンデミック・インフェクション",
    "ruby": "パンデミック・インフェクション",
@@ -110,6 +300,26 @@
    "sub": "normal",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP071"
+  },
+  {
+   "cid": -806177466,
+   "name": "マックス・サティスファクション",
+   "ruby": "マックス・サティスファクション",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP074"
+  },
+  {
+   "cid": -748896742,
+   "name": "ピィニャ・ダイブ",
+   "ruby": "ピィニャ・ダイブ",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP075"
   },
   {
    "cid": -119861936,
@@ -180,6 +390,16 @@
    "sub": "normal",
    "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
    "number": "MVB1-JP008"
+  },
+  {
+   "cid": -202179130,
+   "name": "高速詠唱",
+   "ruby": "こうそくえいしょう",
+   "kind": "trap",
+   "level": 0,
+   "sub": "normal",
+   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "number": "MVB1-JP009"
   }
  ]
 }
