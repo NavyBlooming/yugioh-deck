@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "cards": [
   {
    "cid": -206936730,
@@ -122,6 +122,36 @@
    "number": "PASO-JP017"
   },
   {
+   "cid": -832439292,
+   "name": "Ｌｉｖｅ☆Ｔｗｉｎ ｆｅａｔ. マジカルーナ",
+   "ruby": "ライブツイン フィーチャリング マジカルーナ",
+   "kind": "effect",
+   "level": 2,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP018"
+  },
+  {
+   "cid": -643349184,
+   "name": "Ｌｉｖｅ☆Ｔｗｉｎｓ キスキル・リィラ",
+   "ruby": "ライブツインズ キスキル・リィラ",
+   "kind": "effect",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP019"
+  },
+  {
+   "cid": -380385686,
+   "name": "太陽神の螺穿機－ドリラゴ",
+   "ruby": "たいようしんのらせんき－ドリラゴ",
+   "kind": "effect",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP020"
+  },
+  {
    "cid": -420251238,
    "name": "ホワイト・ホーンズ・バスター・ドラゴン",
    "ruby": "ホワイト・ホーンズ・バスター・ドラゴン",
@@ -172,6 +202,16 @@
    "number": "PASO-JP031"
   },
   {
+   "cid": -23047944,
+   "name": "ハーピィズペット竜・ＬＳ",
+   "ruby": "ハーピィズペットドラゴン・ロイヤル・サーヴァント",
+   "kind": "fusion",
+   "level": 7,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP032"
+  },
+  {
    "cid": -242895079,
    "name": "冥府の瞳 ワンハンドレッド・アイ・ドラゴン",
    "ruby": "めいふのひとみ ワンハンドレッド・アイ・ドラゴン",
@@ -220,6 +260,36 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP040"
+  },
+  {
+   "cid": -229899210,
+   "name": "Ｅｖｉｌ★Ｔｗｉｎ リィラ・ジェイル",
+   "ruby": "イビルツイン リィラ・ジェイル",
+   "kind": "link",
+   "level": 1,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP044"
+  },
+  {
+   "cid": -7954642,
+   "name": "Ｅｖｉｌ★Ｔｗｉｎ’ｓ テッキー・ティッキー",
+   "ruby": "イビルツインズ テッキー・ティッキー",
+   "kind": "link",
+   "level": 2,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP045"
+  },
+  {
+   "cid": -346012283,
+   "name": "Ｅｖｉｌ★Ｔｗｉｎｓ キスキル・リィラ・リリートゥ",
+   "ruby": "イビルツインズ キスキル・リィラ・リリートゥ",
+   "kind": "link",
+   "level": 4,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP046"
   },
   {
    "cid": -99842597,
@@ -292,6 +362,66 @@
    "number": "PASO-JP057"
   },
   {
+   "cid": -584810058,
+   "name": "Ｌｉｖｅ☆Ｔｗｉｎ プレミアム",
+   "ruby": "ライブツイン プレミアム",
+   "kind": "spell",
+   "level": 0,
+   "sub": "field",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP059"
+  },
+  {
+   "cid": -284818906,
+   "name": "太陽神解合",
+   "ruby": "たいようしんかいごう",
+   "kind": "spell",
+   "level": 0,
+   "sub": "quickplay",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP060"
+  },
+  {
+   "cid": -82852948,
+   "name": "アマゾネスの誇り",
+   "ruby": "アマゾネスのほこり",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP061"
+  },
+  {
+   "cid": -550917568,
+   "name": "最後の賭け",
+   "ruby": "ラスト・タイム・マジック",
+   "kind": "spell",
+   "level": 0,
+   "sub": "quickplay",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP066"
+  },
+  {
+   "cid": -687932059,
+   "name": "混沌奥義－カオス・アルテマ",
+   "ruby": "こんとんおうぎ－カオス・アルテマ",
+   "kind": "spell",
+   "level": 0,
+   "sub": "quickplay",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP068"
+  },
+  {
+   "cid": -322111226,
+   "name": "滅びのバーンストリーム",
+   "ruby": "ほろびのバーンストリーム",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP069"
+  },
+  {
    "cid": -446490490,
    "name": "パンデミック・インフェクション",
    "ruby": "パンデミック・インフェクション",
@@ -322,84 +452,44 @@
    "number": "PASO-JP075"
   },
   {
-   "cid": -119861936,
-   "name": "王の記憶－オベリスクの巨神兵",
-   "ruby": "ファラオのきおく－オベリスクのきょしんへい",
-   "kind": "effect",
-   "level": 10,
-   "sub": "",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP001"
+   "cid": -770068295,
+   "name": "Ｅｖｉｌ★Ｔｗｉｎ レガシー",
+   "ruby": "イビルツイン レガシー",
+   "kind": "trap",
+   "level": 0,
+   "sub": "counter",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP076"
   },
   {
-   "cid": -924296231,
-   "name": "黒金の暴竜ガンドラＸ",
-   "ruby": "くろがねのぼうりゅうガンドラクロス",
+   "cid": -508319396,
+   "name": "精霊獣ディアバウンド",
+   "ruby": "カーディアバウンド",
    "kind": "effect",
    "level": 8,
    "sub": "",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP002"
+   "set": "RARITY COLLECTION －CLIMAX SCENE EDITION－",
+   "number": "RC05-JP001"
   },
   {
-   "cid": -175291958,
-   "name": "方界雷霆",
-   "ruby": "ほうかいヴァジュラ",
-   "kind": "spell",
+   "cid": -186080975,
+   "name": "螺旋波動",
+   "ruby": "らせんはどう",
+   "kind": "trap",
    "level": 0,
    "sub": "normal",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP004"
+   "set": "RARITY COLLECTION －CLIMAX SCENE EDITION－",
+   "number": "RC05-JP007"
   },
   {
-   "cid": -660559542,
-   "name": "時空鎖",
-   "ruby": "タイムチェーン",
+   "cid": -702517681,
+   "name": "闇迷彩",
+   "ruby": "やみめいさい",
    "kind": "trap",
    "level": 0,
    "sub": "continuous",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP005"
-  },
-  {
-   "cid": -598358624,
-   "name": "強化反撃",
-   "ruby": "エンハンスド・カウンター",
-   "kind": "trap",
-   "level": 0,
-   "sub": "normal",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP006"
-  },
-  {
-   "cid": -190760958,
-   "name": "ドラゴンズ・オーブ",
-   "ruby": "ドラゴンズ・オーブ",
-   "kind": "trap",
-   "level": 0,
-   "sub": "normal",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP007"
-  },
-  {
-   "cid": -1520381,
-   "name": "戦士の献身",
-   "ruby": "せんしのけんしん",
-   "kind": "trap",
-   "level": 0,
-   "sub": "normal",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP008"
-  },
-  {
-   "cid": -202179130,
-   "name": "高速詠唱",
-   "ruby": "こうそくえいしょう",
-   "kind": "trap",
-   "level": 0,
-   "sub": "normal",
-   "set": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
-   "number": "MVB1-JP009"
+   "set": "RARITY COLLECTION －CLIMAX SCENE EDITION－",
+   "number": "RC05-JP008"
   }
  ]
 }
