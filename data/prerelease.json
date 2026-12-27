@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "cards": [
   {
    "cid": -206936730,
@@ -182,6 +182,16 @@
    "number": "PASO-JP027"
   },
   {
+   "cid": -130493304,
+   "name": "リインゼルム・ギャロルザキア",
+   "ruby": "リインゼルム・ギャロルザキア",
+   "kind": "ritual",
+   "level": 12,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP028"
+  },
+  {
    "cid": -13654516,
    "name": "真青眼の超究極竜",
    "ruby": "ネオ・ブルーアイズ・ハイパー・アルティメットドラゴン",
@@ -210,6 +220,26 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP032"
+  },
+  {
+   "cid": -686904866,
+   "name": "白鴉の森の幻妖魔女",
+   "ruby": "はくあのもりのディアベルスター・サウレ",
+   "kind": "fusion",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP033"
+  },
+  {
+   "cid": -233518179,
+   "name": "神解光器 タウセネト・アジャト",
+   "ruby": "しんかいこうき タウセネト・アジャト",
+   "kind": "fusion",
+   "level": 8,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP034"
   },
   {
    "cid": -242895079,
@@ -262,6 +292,16 @@
    "number": "PASO-JP040"
   },
   {
+   "cid": -787341290,
+   "name": "レイズ・ムーンの天 シエロ－ショーダウン",
+   "ruby": "レイズ・ムーンのよぞら シエロ－ショーダウン",
+   "kind": "xyz",
+   "level": 7,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP041"
+  },
+  {
    "cid": -229899210,
    "name": "Ｅｖｉｌ★Ｔｗｉｎ リィラ・ジェイル",
    "ruby": "イビルツイン リィラ・ジェイル",
@@ -290,6 +330,16 @@
    "sub": "",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP046"
+  },
+  {
+   "cid": -176788968,
+   "name": "解カレシ異解△ノ門",
+   "ruby": "ヒラカレシイカイノモン",
+   "kind": "link",
+   "level": 3,
+   "sub": "",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP047"
   },
   {
    "cid": -99842597,
@@ -392,6 +442,46 @@
    "number": "PASO-JP061"
   },
   {
+   "cid": -487850148,
+   "name": "白鴉の森の幻妖",
+   "ruby": "はくあのもりのげんよう",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP062"
+  },
+  {
+   "cid": -464844616,
+   "name": "光帰なる王選",
+   "ruby": "セネトスウト・セテプ",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP063"
+  },
+  {
+   "cid": -229387894,
+   "name": "レイズ・ムーンの瞬き",
+   "ruby": "レイズ・ムーンのまたたき",
+   "kind": "spell",
+   "level": 0,
+   "sub": "normal",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP064"
+  },
+  {
+   "cid": -112254155,
+   "name": "異解△聖戦",
+   "ruby": "イカイセイセン",
+   "kind": "spell",
+   "level": 0,
+   "sub": "continuous",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP065"
+  },
+  {
    "cid": -550917568,
    "name": "最後の賭け",
    "ruby": "ラスト・タイム・マジック",
@@ -460,6 +550,16 @@
    "sub": "counter",
    "set": "PRIDE AND SOUL",
    "number": "PASO-JP076"
+  },
+  {
+   "cid": -188782043,
+   "name": "無終なる竜の応酬",
+   "ruby": "リインゼルム・トリビュート",
+   "kind": "trap",
+   "level": 0,
+   "sub": "continuous",
+   "set": "PRIDE AND SOUL",
+   "number": "PASO-JP077"
   },
   {
    "cid": -508319396,
